@@ -1,4 +1,9 @@
+# Preparation
+Update the `version` info in `package.json`.
+
 # Publish
+## Get the Personal Access Token
+Get the token with authority on `repo` & `write:packages` from [here](https://github.com/settings/tokens)
 
 ## Login GitHub with npm command
 ```sh
@@ -35,5 +40,5 @@ If it gives the error, `error https://npm.pkg.github.com/download/@ran350/make10
 yarn add @ran350/make10 --update-checksums
 ```
 
-# reference
+# Reference
 [npmパッケージをGitHubで公開する - Qiita]()
