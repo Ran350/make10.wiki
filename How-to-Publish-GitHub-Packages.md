@@ -19,7 +19,7 @@ The output is expected to be `Ran350`
 npm config set @ran350:registry https://npm.pkg.github.com/
 ```
 
-# Publish
+## Publish
 ```sh
 npm publish
 ```
@@ -30,7 +30,7 @@ npm publish
 yarn add @ran350/make10
 ```
 
-If it gives the error, `error https://npm.pkg.github.com/download/@ran350/make10/(バージョン)/(ハッシュ値): Integrity checked failed for "@ra350/make10" (none of the specified algorithms are supported)`, run the following command.
+If it gives the error, `error https://npm.pkg.github.com/download/@ran350/make10/(VERSION)/(HASH): Integrity checked failed for "@ra350/make10" (none of the specified algorithms are supported)`, run the following command.
 ```sh
 yarn add @ran350/make10 --update-checksums
 ```
