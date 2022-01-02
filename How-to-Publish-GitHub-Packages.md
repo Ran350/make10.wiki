@@ -1,8 +1,16 @@
 # Preparation
+## Version
 Update the `version` info in `package.json`.
 
+## Build
+```sh
+yarn install
+yarn test
+yarn build
+```
+
 # Publish
-## Get the Personal Access Token
+## Personal Access Token
 Get the token with authority on `repo` & `write:packages` from [here](https://github.com/settings/tokens)
 
 ## Login GitHub with npm command
@@ -13,13 +21,13 @@ npm login --registry=https://npm.pkg.github.com/ --scope=ran350
 > Email: *@gmail.com
 ```
 
-## How to Comfirm
+If you want to confirm that it was successful, run the following command.
 ```sh
 npm whoami --registry=https://npm.pkg.github.com/ --scope=ran350
 ```
-The output is expected to be `Ran350`
+The output is expected to be `Ran350`.
 
-## registe the registry to npm command
+## Register the registry
 ```sh
 npm config set @ran350:registry https://npm.pkg.github.com/
 ```
@@ -29,16 +37,5 @@ npm config set @ran350:registry https://npm.pkg.github.com/
 npm publish
 ```
 
-# Install
-## Add the Other Project
-```sh
-yarn add @ran350/make10
-```
-
-If it gives the error, `error https://npm.pkg.github.com/download/@ran350/make10/(VERSION)/(HASH): Integrity checked failed for "@ra350/make10" (none of the specified algorithms are supported)`, run the following command.
-```sh
-yarn add @ran350/make10 --update-checksums
-```
-
 # Reference
-[npmパッケージをGitHubで公開する - Qiita]()
+[npmパッケージをGitHubで公開する - Qiita](https://qiita.com/walk8243/items/15316de6a14694fe0cc8)
